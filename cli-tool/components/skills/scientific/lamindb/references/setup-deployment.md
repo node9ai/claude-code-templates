@@ -41,11 +41,12 @@ pip install 'lamindb[gcp,zarr,fcs]'
 # Biological ontologies (Bionty)
 pip install bionty
 
-# Perturbations and their targets (formerly the wetlab module)
-pip install pertdb
-```
+# Wet lab functionality
+pip install lamindb-wetlab
 
-Do not install `lamindb-wetlab` or `lamindb-clinical`: neither is a Lamin Labs package.
+# Clinical data (OMOP CDM)
+pip install lamindb-clinical
+```
 
 ### Verify Installation
 
@@ -99,7 +100,7 @@ lamin init --storage /path/to/data
 lamin init --storage ./mydata --modules bionty
 
 # Initialize with multiple modules
-lamin init --storage ./mydata --modules bionty,pertdb
+lamin init --storage ./mydata --modules bionty,wetlab
 ```
 
 ### Cloud Storage with SQLite

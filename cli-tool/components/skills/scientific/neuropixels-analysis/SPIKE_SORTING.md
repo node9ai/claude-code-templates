@@ -105,14 +105,9 @@ sorting = si.run_sorter(
 ## SpykingCircus2 (CPU-Only)
 
 ### Installation
-
-SpykingCircus2 is part of SpikeInterface. It needs HDBSCAN and Numba:
-
 ```bash
-pip install hdbscan numba
+pip install spykingcircus
 ```
-
-There is no `spykingcircus` package on PyPI to install.
 
 ### Usage
 ```python
