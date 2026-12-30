@@ -1,0 +1,13 @@
+name: node9 agent-security
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: node9-ai/node9-proxy@4702b113c48dbb67e8160d589167c3e74e2cc96b # v2.104.1
+        with:
+          comment: false # a pull request from a fork cannot get a comment
+          fail-on: never
+          telemetry: false # trial only
